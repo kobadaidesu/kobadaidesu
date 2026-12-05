@@ -10,49 +10,49 @@
   <rect class="card" x="0.5" y="0.5" width="519" height="251" rx="6"/>
   <text x="24" y="36" class="title">Most Used Languages</text>
   <rect x="24" y="58" width="472" height="10" rx="5" fill="#21262d"/>
-  <rect x="24" y="58" width="113" height="10" rx="5" fill="#00ADD8"/>
-    <rect x="137" y="58" width="98" height="10" rx="0" fill="#3572A5"/>
-    <rect x="235" y="58" width="79" height="10" rx="0" fill="#DEA584"/>
-    <rect x="314" y="58" width="63" height="10" rx="0" fill="#3178C6"/>
-    <rect x="377" y="58" width="30" height="10" rx="0" fill="#555555"/>
-    <rect x="407" y="58" width="22" height="10" rx="0" fill="#F1E05A"/>
-    <rect x="429" y="58" width="20" height="10" rx="0" fill="#F05138"/>
-    <rect x="449" y="58" width="10" height="10" rx="0" fill="#89E051"/>
-    <rect x="459" y="58" width="37" height="10" rx="0" fill="#8B949E"/>
+  <rect x="24" y="58" width="158" height="10" rx="5" fill="#00ADD8"/>
+    <rect x="182" y="58" width="80" height="10" rx="0" fill="#3572A5"/>
+    <rect x="262" y="58" width="68" height="10" rx="0" fill="#3178C6"/>
+    <rect x="330" y="58" width="64" height="10" rx="0" fill="#DEA584"/>
+    <rect x="394" y="58" width="24" height="10" rx="0" fill="#555555"/>
+    <rect x="418" y="58" width="21" height="10" rx="0" fill="#F1E05A"/>
+    <rect x="439" y="58" width="16" height="10" rx="0" fill="#F05138"/>
+    <rect x="455" y="58" width="10" height="10" rx="0" fill="#89E051"/>
+    <rect x="465" y="58" width="31" height="10" rx="0" fill="#8B949E"/>
   
     <circle cx="30" cy="87" r="5" fill="#00ADD8"/>
     <text x="44" y="92" class="lang">Go</text>
-    <text x="184" y="92" class="pct">24.0%</text>
+    <text x="184" y="92" class="pct">33.5%</text>
 
     <circle cx="276" cy="87" r="5" fill="#3572A5"/>
     <text x="290" y="92" class="lang">Python</text>
-    <text x="430" y="92" class="pct">20.8%</text>
+    <text x="430" y="92" class="pct">16.9%</text>
 
-    <circle cx="30" cy="117" r="5" fill="#DEA584"/>
-    <text x="44" y="122" class="lang">Rust</text>
-    <text x="184" y="122" class="pct">16.8%</text>
+    <circle cx="30" cy="117" r="5" fill="#3178C6"/>
+    <text x="44" y="122" class="lang">TypeScript</text>
+    <text x="184" y="122" class="pct">14.3%</text>
 
-    <circle cx="276" cy="117" r="5" fill="#3178C6"/>
-    <text x="290" y="122" class="lang">TypeScript</text>
+    <circle cx="276" cy="117" r="5" fill="#DEA584"/>
+    <text x="290" y="122" class="lang">Rust</text>
     <text x="430" y="122" class="pct">13.5%</text>
 
     <circle cx="30" cy="147" r="5" fill="#555555"/>
     <text x="44" y="152" class="lang">C</text>
-    <text x="184" y="152" class="pct">6.3%</text>
+    <text x="184" y="152" class="pct">5.1%</text>
 
     <circle cx="276" cy="147" r="5" fill="#F1E05A"/>
     <text x="290" y="152" class="lang">JavaScript</text>
-    <text x="430" y="152" class="pct">4.7%</text>
+    <text x="430" y="152" class="pct">4.5%</text>
 
     <circle cx="30" cy="177" r="5" fill="#F05138"/>
     <text x="44" y="182" class="lang">Swift</text>
-    <text x="184" y="182" class="pct">4.3%</text>
+    <text x="184" y="182" class="pct">3.5%</text>
 
     <circle cx="276" cy="177" r="5" fill="#89E051"/>
     <text x="290" y="182" class="lang">Shell</text>
-    <text x="430" y="182" class="pct">2.2%</text>
+    <text x="430" y="182" class="pct">2.1%</text>
 
     <circle cx="30" cy="207" r="5" fill="#8B949E"/>
     <text x="44" y="212" class="lang">Other</text>
-    <text x="184" y="212" class="pct">7.5%</text>
+    <text x="184" y="212" class="pct">6.7%</text>
 </svg>
