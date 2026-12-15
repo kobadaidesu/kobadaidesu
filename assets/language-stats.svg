@@ -15,10 +15,10 @@
     <rect x="264" y="58" width="67" height="10" rx="0" fill="#3178C6"/>
     <rect x="331" y="58" width="63" height="10" rx="0" fill="#DEA584"/>
     <rect x="394" y="58" width="24" height="10" rx="0" fill="#555555"/>
-    <rect x="418" y="58" width="21" height="10" rx="0" fill="#F1E05A"/>
-    <rect x="439" y="58" width="16" height="10" rx="0" fill="#F05138"/>
-    <rect x="455" y="58" width="10" height="10" rx="0" fill="#89E051"/>
-    <rect x="465" y="58" width="31" height="10" rx="0" fill="#8B949E"/>
+    <rect x="418" y="58" width="22" height="10" rx="0" fill="#F1E05A"/>
+    <rect x="440" y="58" width="16" height="10" rx="0" fill="#F05138"/>
+    <rect x="456" y="58" width="10" height="10" rx="0" fill="#89E051"/>
+    <rect x="466" y="58" width="30" height="10" rx="0" fill="#8B949E"/>
   
     <circle cx="30" cy="87" r="5" fill="#00ADD8"/>
     <text x="44" y="92" class="lang">Go</text>
@@ -42,7 +42,7 @@
 
     <circle cx="276" cy="147" r="5" fill="#F1E05A"/>
     <text x="290" y="152" class="lang">JavaScript</text>
-    <text x="430" y="152" class="pct">4.5%</text>
+    <text x="430" y="152" class="pct">4.6%</text>
 
     <circle cx="30" cy="177" r="5" fill="#F05138"/>
     <text x="44" y="182" class="lang">Swift</text>
