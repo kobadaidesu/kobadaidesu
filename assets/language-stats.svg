@@ -16,13 +16,13 @@
     <rect x="337" y="58" width="58" height="10" rx="0" fill="#DEA584"/>
     <rect x="395" y="58" width="23" height="10" rx="0" fill="#555555"/>
     <rect x="418" y="58" width="20" height="10" rx="0" fill="#F1E05A"/>
-    <rect x="438" y="58" width="19" height="10" rx="0" fill="#F05138"/>
-    <rect x="457" y="58" width="10" height="10" rx="0" fill="#89E051"/>
-    <rect x="467" y="58" width="29" height="10" rx="0" fill="#8B949E"/>
+    <rect x="438" y="58" width="20" height="10" rx="0" fill="#F05138"/>
+    <rect x="458" y="58" width="10" height="10" rx="0" fill="#89E051"/>
+    <rect x="468" y="58" width="28" height="10" rx="0" fill="#8B949E"/>
   
     <circle cx="30" cy="87" r="5" fill="#00ADD8"/>
     <text x="44" y="92" class="lang">Go</text>
-    <text x="184" y="92" class="pct">37.7%</text>
+    <text x="184" y="92" class="pct">37.6%</text>
 
     <circle cx="276" cy="87" r="5" fill="#3572A5"/>
     <text x="290" y="92" class="lang">Python</text>
